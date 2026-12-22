@@ -1,0 +1,10 @@
+{
+  "name": "lyric-player",
+  "version": "1.0.0",
+  "description": "a fully self-built music player custom element with word-synced lyrics and music video sync. no dependencies.",
+  "main": "lyric-player.js",
+  "files": ["lyric-player.js", "README.md", "LICENSE"],
+  "keywords": ["music-player", "lyrics", "lrc", "web-component", "custom-element", "vanilla"],
+  "license": "MIT",
+  "author": "41asus"
+}
